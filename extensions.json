@@ -1,0 +1,7 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "tonybaloney.vscode-pets",
+    "github.vscode-github-actions"
+  ]
+}
